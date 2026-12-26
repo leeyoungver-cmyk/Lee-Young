@@ -533,5 +533,27 @@
     "updatedAt": "2026-05-16T09:20:34.776Z",
     "titleEn": "Wind Flower",
     "mediumEn": "Mixed media on canvas, 53 x 72.7 cm"
+  },
+  {
+    "title": "〈Leeeeemoooon!〉",
+    "year": "2026",
+    "medium": "나무 합판, 석고, 모형 레몬, 아카이벌 피그먼트 프린트, 이미지 생성 프롬프트, 가변 설치",
+    "images": [
+      {
+        "src": "/uploads/lemon-2026-1.jpg"
+      },
+      {
+        "src": "/uploads/lemon-2026-2.jpg"
+      },
+      {
+        "src": "/uploads/lemon-2026-3.jpg"
+      }
+    ],
+    "id": "lemon-2026",
+    "order": 28,
+    "createdAt": "2026-12-26T13:29:21.847Z",
+    "updatedAt": "2026-12-26T13:29:21.847Z",
+    "titleEn": "〈Leeeeemoooon!〉",
+    "mediumEn": "Plywood, plaster, artificial lemons, archival pigment print, image generation prompt, variable installation"
   }
 ]
