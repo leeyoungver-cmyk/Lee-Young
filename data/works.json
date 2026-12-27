@@ -1,8 +1,39 @@
 [
   {
+    "id": "fenomenon-anemoia-2026",
+    "title": "페노메넌 / 아네모이아",
+    "titleEn": "Fenomenon / Anemoia",
+    "year": "2026",
+    "medium": "비디오 설치, 사운드 설치",
+    "mediumEn": "Video installation, sound installation",
+    "description": "페노메넌 / Fenomenon, 2026\n비디오 설치, 단채널 비디오, 흑백·컬러, 무음, 미러 시트지 부착 패널, 120 × 75 cm, 1분 47초\n\n아네모이아 / Anemoia, 2026\n사운드 설치, 2채널 사운드, 스피커 2대\n\n사운드 디자인 및 엔지니어링: Mono Lens",
+    "descriptionEn": "Fenomenon, 2026\nVideo installation, single-channel video, black and white and color, silent, panel covered with mirror film, 120 × 75 cm, 1 min 47 sec\n\nAnemoia, 2026\nSound installation, two-channel sound, two speakers\n\nSound design and engineering: Mono Lens",
+    "images": [
+      {
+        "src": "/uploads/fenomenon-anemoia-2026-13.jpg"
+      },
+      {
+        "src": "/uploads/fenomenon-anemoia-2026-10.jpg"
+      },
+      {
+        "src": "/uploads/fenomenon-anemoia-2026-11.jpg"
+      },
+      {
+        "src": "/uploads/fenomenon-anemoia-2026-12.jpg"
+      },
+      {
+        "src": "/uploads/fenomenon-anemoia-2026-14.jpg"
+      }
+    ],
+    "order": 0,
+    "createdAt": "2026-12-27T07:00:46.509Z",
+    "updatedAt": "2026-12-27T07:00:46.509Z",
+    "url": "https://youtu.be/wDbE5Q5Uu4o"
+  },
+  {
     "id": "snow-person-airplane-2026",
-    "title": "〈눈-사람-비행기〉",
-    "titleEn": "〈Snow–Person–Airplane〉",
+    "title": "눈-사람-비행기",
+    "titleEn": "Snow–Person–Airplane",
     "year": "2026",
     "medium": "석고, 알루미늄, 프린트 이미지, 가변 설치",
     "mediumEn": "Plaster, aluminum, printed images, variable installation",
@@ -20,7 +51,7 @@
         "src": "/uploads/snow-person-airplane-2026-02.jpg"
       }
     ],
-    "order": 0,
+    "order": 1,
     "createdAt": "2026-12-27T07:00:46.509Z",
     "updatedAt": "2026-12-27T07:00:46.509Z"
   },
@@ -36,14 +67,14 @@
         "src": "/uploads/remaining-balls-2026-05.jpg"
       }
     ],
-    "order": 1,
+    "order": 2,
     "createdAt": "2026-12-27T07:00:46.509Z",
     "updatedAt": "2026-12-27T07:00:46.509Z"
   },
   {
     "id": "until-objects-arrive-2026",
-    "title": "《사물이 도착하기까지》",
-    "titleEn": "《Until Objects Arrive》",
+    "title": "사물이 도착하기까지",
+    "titleEn": "Until Objects Arrive",
     "year": "2026",
     "description": "전시 서문 발췌\n\n《사물이 도착하기까지》는 사물이 우리에게 이미지로 먼저 도착하는 시대를 이야기한다.\n\n오늘날 사물은 물리적인 형태를 넘어 이미지로 복제되고 데이터로 저장되며, 때로는 실물보다 화면 속에서 더 자주 소비된다.\n\n(중략)\n\n장은영은 사물이 우리에게 도착하기 전 이미지로 먼저 존재하는 표면과 그 표면이 엮어내는 물리적 부피에 주목한다.\n\n익숙한 표면을 새로운 부피와 결합하면서 이미지로 짐작했던 사물의 모습이 눈앞에서 어떻게 달라지는지 살핀다.",
     "descriptionEn": "Excerpt from the exhibition introduction\n\n《Until Objects Arrive》 addresses an age in which objects reach us first as images.\n\nToday, objects extend beyond their physical forms. They are reproduced as images and stored as data, and are sometimes encountered more often on screens than in physical form.\n\n(Excerpt omitted)\n\nJang Eunyoung focuses on surfaces that exist first as images before objects reach us, and on the physical volumes woven together by those surfaces.\n\nBy combining familiar surfaces with new volumes, he examines how the forms of objects we imagined through images change when they appear before our eyes.",
@@ -59,36 +90,6 @@
       },
       {
         "src": "/uploads/until-objects-arrive-2026-08.jpg"
-      }
-    ],
-    "order": 2,
-    "createdAt": "2026-12-27T07:00:46.509Z",
-    "updatedAt": "2026-12-27T07:00:46.509Z"
-  },
-  {
-    "id": "fenomenon-anemoia-2026",
-    "title": "〈페노메넌〉 / 〈아네모이아〉",
-    "titleEn": "〈Fenomenon〉 / 〈Anemoia〉",
-    "year": "2026",
-    "medium": "비디오 설치, 사운드 설치",
-    "mediumEn": "Video installation, sound installation",
-    "description": "〈페노메넌〉(Fenomenon), 2026\n비디오 설치, 단채널 비디오, 흑백·컬러, 무음, 미러 시트지 부착 패널, 120 × 75 cm, 1분 47초\n\n〈아네모이아〉(Anemoia), 2026\n사운드 설치, 2채널 사운드, 스피커 2대\n\n사운드 디자인 및 엔지니어링: Mono Lens",
-    "descriptionEn": "〈Fenomenon〉, 2026\nVideo installation, single-channel video, black and white and color, silent, panel covered with mirror film, 120 × 75 cm, 1 min 47 sec\n\n〈Anemoia〉, 2026\nSound installation, two-channel sound, two speakers\n\nSound design and engineering: Mono Lens",
-    "images": [
-      {
-        "src": "/uploads/fenomenon-anemoia-2026-13.jpg"
-      },
-      {
-        "src": "/uploads/fenomenon-anemoia-2026-10.jpg"
-      },
-      {
-        "src": "/uploads/fenomenon-anemoia-2026-11.jpg"
-      },
-      {
-        "src": "/uploads/fenomenon-anemoia-2026-12.jpg"
-      },
-      {
-        "src": "/uploads/fenomenon-anemoia-2026-14.jpg"
       }
     ],
     "order": 3,
@@ -112,7 +113,7 @@
     "mediumEn": "image transfer on panel, 3D print, resin, 25 x 15 cm"
   },
   {
-    "title": "〈Leeeeemoooon!〉",
+    "title": "Leeeeemoooon!",
     "year": "2026",
     "medium": "나무 합판, 석고, 모형 레몬, 아카이벌 피그먼트 프린트, 이미지 생성 프롬프트, 가변 설치",
     "images": [
@@ -130,7 +131,7 @@
     "order": 5,
     "createdAt": "2026-12-26T13:29:21.847Z",
     "updatedAt": "2026-12-26T13:29:21.847Z",
-    "titleEn": "〈Leeeeemoooon!〉",
+    "titleEn": "Leeeeemoooon!",
     "mediumEn": "Plywood, plaster, artificial lemons, archival pigment print, image generation prompt, variable installation"
   },
   {
