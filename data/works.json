@@ -555,5 +555,21 @@
     "updatedAt": "2026-12-26T13:29:21.847Z",
     "titleEn": "〈Leeeeemoooon!〉",
     "mediumEn": "Plywood, plaster, artificial lemons, archival pigment print, image generation prompt, variable installation"
+  },
+  {
+    "title": "Don't Look Up",
+    "year": "2026",
+    "medium": "판넬 위에 이미지 전사, 3D 프린트, 레진, 25 x 15 cm",
+    "images": [
+      {
+        "src": "/uploads/dont-look-up-2026.jpg"
+      }
+    ],
+    "id": "dont-look-up-2026",
+    "order": 29,
+    "createdAt": "2026-12-27T06:45:20.912Z",
+    "updatedAt": "2026-12-27T06:45:20.912Z",
+    "titleEn": "Don't Look Up",
+    "mediumEn": "image transfer on panel, 3D print, resin, 25 x 15 cm"
   }
 ]
