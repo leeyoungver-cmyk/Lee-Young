@@ -14,7 +14,6 @@ export type Work = {
   descriptionEn?: string;
   url?: string;
   images: WorkImage[];
-  pairedViews?: boolean;
   order: number;
   createdAt: string;
   updatedAt: string;
