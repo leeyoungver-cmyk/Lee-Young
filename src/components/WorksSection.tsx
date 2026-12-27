@@ -163,14 +163,20 @@ function WorkLightbox({ work, onClose, lang = 'ko' }: { work: Work; onClose: () 
           )}
         </div>
 
-        <div className="mt-16 md:mt-20 space-y-10">
+        <div className={work.pairedViews
+          ? 'mt-16 md:mt-20 grid grid-cols-2 gap-3 md:gap-6'
+          : 'mt-16 md:mt-20 space-y-10'
+        }>
           {work.images.map((img, i) => (
-            <figure key={i}>
+            <figure key={i} className={work.pairedViews && i >= 2 ? 'col-span-2' : undefined}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={img.src}
                 alt={img.caption ?? `${work.title} ${i + 1}`}
-                className="w-full h-auto opacity-0 transition-opacity duration-700"
+                className={work.pairedViews && i < 2
+                  ? 'w-full aspect-[4/5] object-cover opacity-0 transition-opacity duration-700'
+                  : 'w-full h-auto opacity-0 transition-opacity duration-700'
+                }
                 onLoad={(e) => { (e.currentTarget as HTMLImageElement).style.opacity = '1'; }}
               />
               {img.caption && (
